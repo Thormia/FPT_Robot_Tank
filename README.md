@@ -6,7 +6,9 @@ Xe tăng bánh xích in 3D, điều khiển qua WiFi bằng **Seeed Studio XIAO 
 
 ## Video chạy thực tế
 
-▶️ [Xem video demo](Videos/demo.mp4)
+[![Video demo](Videos/demo.gif)](Videos/demo.mp4)
+
+▶️ Bấm vào ảnh để xem video gốc có âm thanh.
 
 ## Tính năng
 
