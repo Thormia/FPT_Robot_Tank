@@ -2,7 +2,7 @@
 
 Xe tăng bánh xích in 3D, điều khiển qua WiFi bằng **Seeed Studio XIAO ESP32S3 Sense**. Mở trình duyệt trên điện thoại hoặc máy tính là vừa xem được camera trực tiếp (FPV) vừa lái được xe.
 
-> **Lưu ý:** Đây **không phải** sản phẩm do tôi thiết kế. Mã nguồn, file STL, sơ đồ mạch và ảnh trong repo đều lấy từ dự án gốc [Robu-In/FPV-ROBO-TANK](https://github.com/Robu-In/FPV-ROBO-TANK). Tôi chỉ tải về, lắp ráp và chạy thử lại. Phần do tôi tự làm là **video chạy thực tế** bên dưới.
+> **Lưu ý:** Đây **không phải** sản phẩm do tôi thiết kế. Mã nguồn, file STL, sơ đồ mạch và ảnh trong repo đều lấy từ dự án gốc [Robu-In/FPV-ROBO-TANK](https://github.com/Robu-In/FPV-ROBO-TANK). Tôi chỉ tải về, lắp ráp và chạy thử lại. Mã nguồn có sửa một số chỗ cho tương thích với thư viện và phiên bản board ESP32 hiện tại. Phần do tôi tự làm là **video chạy thực tế** bên dưới.
 
 ![Robot Tank](Images/IMG_9673.JPG)
 
@@ -95,7 +95,7 @@ Mọi công sức thiết kế thuộc về tác giả dự án gốc **[Robu-In
 
 | Nội dung | Nguồn |
 |---|---|
-| Mã nguồn (`Mini_FPV_Robotank/`) | Dự án gốc. Tôi chỉ chỉnh vài chỗ nhỏ để chạy trên mạch của mình (tên/mật khẩu WiFi, chân LED, độ phân giải camera) |
+| Mã nguồn (`Mini_FPV_Robotank/`) | Dự án gốc. Tôi có sửa một số chỗ cho tương thích với thư viện và phiên bản board ESP32 hiện tại, đồng thời chỉnh cho hợp với mạch của mình (tên/mật khẩu WiFi, chân LED, độ phân giải camera) |
 | File in 3D (`ROBO_Tank_STL/`) | Dự án gốc |
 | Sơ đồ mạch (`Circuit_diagram/`) | Dự án gốc |
 | Ảnh (`Images/`) | Dự án gốc |
