@@ -4,6 +4,10 @@ Xe tăng bánh xích in 3D, điều khiển qua WiFi bằng **Seeed Studio XIAO 
 
 ![Robot Tank](Images/IMG_9673.JPG)
 
+## Video chạy thực tế
+
+▶️ [Xem video demo](Videos/demo.mp4)
+
 ## Tính năng
 
 - ESP32S3 tự phát WiFi (Access Point), không cần router
@@ -20,6 +24,7 @@ Xe tăng bánh xích in 3D, điều khiển qua WiFi bằng **Seeed Studio XIAO 
 | `ROBO_Tank_STL/` | File STL để in 3D: khung, bánh chủ động, bánh bị động, xích, giá đỡ, vỏ cảm biến siêu âm |
 | `Circuit_diagram/` | Sơ đồ nối dây |
 | `Images/` | Ảnh xe hoàn thiện |
+| `Videos/` | Video xe chạy thực tế |
 
 ## Linh kiện
 
