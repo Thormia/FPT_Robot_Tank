@@ -16,6 +16,12 @@ Xe tăng bánh xích in 3D, điều khiển qua WiFi bằng **Seeed Studio XIAO 
 
 *Video: do tôi tự quay khi chạy thử lại dự án.*
 
+## Video gốc của tác giả
+
+[![Video gốc trên YouTube](https://img.youtube.com/vi/SI4YrXcu4fI/hqdefault.jpg)](https://www.youtube.com/watch?v=SI4YrXcu4fI)
+
+▶️ Bấm vào ảnh để xem trên YouTube: https://www.youtube.com/watch?v=SI4YrXcu4fI
+
 ## Tính năng
 
 - ESP32S3 tự phát WiFi (Access Point), không cần router
@@ -91,7 +97,7 @@ Pin 9V cấp cho động cơ qua cổng nguồn của L293D, còn pin LiPo cấp
 
 ## Nguồn gốc & bản quyền
 
-Mọi công sức thiết kế thuộc về tác giả dự án gốc **[Robu-In/FPV-ROBO-TANK](https://github.com/Robu-In/FPV-ROBO-TANK)**.
+Mọi công sức thiết kế thuộc về tác giả dự án gốc **[Robu-In/FPV-ROBO-TANK](https://github.com/Robu-In/FPV-ROBO-TANK)**. Video hướng dẫn gốc: [YouTube](https://www.youtube.com/watch?v=SI4YrXcu4fI).
 
 | Nội dung | Nguồn |
 |---|---|
